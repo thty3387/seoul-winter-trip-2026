@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#fce5ec">
+  <title>私人行程 · 解鎖</title>
+  <style>
+    * {box-sizing:border-box}
+    body {margin:0;min-height:100svh;display:grid;place-items:center;padding:1.25rem;background:#fff7f9;color:#382832;font:1rem/1.55 "PingFang HK","Microsoft JhengHei",system-ui,sans-serif}
+    main {width:min(100%,26rem);border:1px solid #e9cad4;border-radius:1.5rem;background:white;padding:clamp(1.4rem,6vw,2.6rem);box-shadow:0 1rem 3rem #74485c10}
+    h1 {margin:0 0 1.2rem;font-size:2rem}
+    label {display:block;margin-bottom:.4rem;font-weight:650}
+    input,button {width:100%;min-height:3rem;border-radius:.65rem;font:inherit}
+    input {padding:.65rem .8rem;border:1px solid #a98593}
+    button {margin-top:.9rem;background:#8c375a;color:white;border:0;font-weight:bold;cursor:pointer}
+    button:disabled {opacity:.65;cursor:wait}
+    :focus-visible {outline:3px solid #81365a;outline-offset:3px}
+    #status {color:#832445;margin:0} #status:not(:empty) {margin-top:.8rem}
+  </style>
+  <script defer src="./unlock.js"></script>
+</head>
+<body>
+  <main>
+    <h1>私人行程</h1>
+    <form id="unlock">
+      <label for="pass">行程密碼</label>
+      <input id="pass" type="password" autocomplete="current-password" required>
+      <button type="submit">解鎖行程</button>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+    <noscript>請開啟 JavaScript，以便喺瀏覽器解鎖行程。</noscript>
+  </main>
+</body>
+</html>
